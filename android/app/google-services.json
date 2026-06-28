@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "739772724734",
+    "project_id": "coslib-att",
+    "storage_bucket": "coslib-att.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:739772724734:android:dd5e00ae31a1d9bdeefcaf",
+        "android_client_info": {
+          "package_name": "com.senate.coslib"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqWo5NmJHsBmw4Zg2QQ7YEPC0lhkUTzmA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
